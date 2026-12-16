@@ -21,7 +21,7 @@
         <java.version>25</java.version>
         <livekit-server.version>0.17.1</livekit-server.version>
         <java-jwt.version>4.6.2</java-jwt.version>
-        <springdoc.version>3.2.1</springdoc.version>
+        <springdoc.version>3.3.0</springdoc.version>
     </properties>
 
     <dependencies>
